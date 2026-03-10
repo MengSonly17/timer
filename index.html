@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+
+    <!-- tailwind css cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+    <div class="flex justify-center items-center h-[100vh]">
+        <div class="px-5 py-6 text-center w-[450px]">
+            <h1 class="text-6xl font-bold">Timer</h1>
+
+            <p id="timer" class="m-0 p-0 my-10 text-5xl">30:00</p>
+
+            <div class="flex justify-center">
+                <button id="start" class="uppercase mx-3 hover:text-white bg-green-500 font-semibold m-0 p-0 cursor-pointer   px-3 py-2 rounded-sm">start</button>
+                <button id="stop" class="uppercasev mx-3 hover:text-white bg-red-500 font-semibold m-0 p-0 cursor-pointer   px-3 py-2 rounded-sm">stop</button>
+                <button id="reset" class="uppercase mx-3 hover:text-white bg-blue-500 font-semibold m-0 p-0 cursor-pointer  px-3 py-2 rounded-sm">reset</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
